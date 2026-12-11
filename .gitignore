@@ -1,6 +1,7 @@
 CMakeLists.txt.user
 .DS_Store
 build/
+build-host/
 CMakeCache.txt
 CMakeFiles
 CMakeScripts
@@ -12,3 +13,13 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 .cache
+tmp/
+.factory/
+dist/
+keys/*.pem
+tools/onenet_nvs.csv
+tools/onenet_nvs_*.csv
+tools/fleet_config.json
+tools/*audit*.csv
+__pycache__/
+*.pyc
