@@ -1,7 +1,7 @@
 # ESP32S3_Adapter_V2 Hardware Interface & RF Specification
 
 > **Hardware Revision**: `ESP32S3_Adapter_V2` (Schematic `ESP32_Adapter_V2 V1.0`, 7 sheets, created `2026-01-30`, MCU sheet updated `2026-04-25`)
-> **Wireless Configuration**: **E34-2G4H20D** 2.4 GHz FHSS wireless UART transceiver module; **4G module is NOT used** (onboard `H2` header unpopulated)
+> **Wireless Configuration**: **E34-2G4H20D** 2.4 GHz FHSS wireless UART transceiver module (with MCU external Wi-Fi IPEX antenna connector)
 
 ---
 
@@ -16,7 +16,7 @@
 | **Quad UART Bridge** | `U9` `CH9434M` (QFN-48 + `X1` 32 MHz) | Active | SPI to 4×UART, 1536 B FIFO/ch, active-low `INT#` interrupt & `RST` hardware reset |
 | **Serial Transceivers** | `U3/U4` `SP3232EEY` · `U5–U8` `SP3485EN` | Active | 4× RS232 + 4× half-duplex RS485 (120 Ω term + 10 Ω series), `SW4–SW11` switching |
 | **Power & Protection** | `U2` `LM2596S-5.0` · `Q3` `XC6220B331MR-G` | Active | 7–33 V input, 3× 1.5 A PTC + SS54A rev-prot, 5 V/3 A buck + 3.3 V/1 A LDO |
-| **Reserved / Unused** | `CARD1` (`XKTF-015-N`) · `H2` (`FH-00882`) | Reserved / **Unused** | `CARD1`: reserved 1-bit MicroSD slot; `H2`: 4G header (**NOT used, keep unpopulated**) |
+| **Reserved Interface** | `CARD1` (`XKTF-015-N`) | Reserved | `CARD1`: reserved 1-bit MicroSD slot |
 
 ```mermaid
 flowchart LR
@@ -84,7 +84,6 @@ flowchart LR
 | **RESET / BOOT** | `SW2` / `SW3` (`TS-1088R-02526`) | `EN` (`CHIP_PU`) / `IO0` | `EN` RC delay (`R6` 10 kΩ + `C3` 1 uF); hold `BOOT` + tap `RESET` to enter ROM download mode |
 | **Status LEDs** | `LED1` Grn / `LED2` Blu / `LED3` Red | `IO17` (`LED_G`) / `IO16` (`LED_B`) | `LED1/2` driven via 1 kΩ + `S8050` NPN (active-High, 10 kΩ series); `LED3` is `+5V` power indicator |
 | **MicroSD (Reserved)** | `CARD1` (`XKTF-015-N`) | `IO10`(`DAT0`), `IO11`(`CLK`), `IO12`(`CMD`) | 1-bit SDMMC with 0 Ω series, 10 kΩ pull-ups, `D13–D15` (`LESD8D3.3CAT5G`) ESD; no CD pin |
-| **4G Header (Unused)** | `H2` (`FH-00882`, 8P) | `IO1/IO2/IO43/IO44`, `+5V`, `GND` | **NOT used in this variant; leave `H2` unpopulated**; note `H2.5/H2.6` wire to `TXD0/RXD0` |
 
 ## 5. ESP32-S3 Key Hardware Pinout Summary (`U1` `ESP32-S3-WROOM-1U-N16R8`)
 
@@ -96,7 +95,6 @@ flowchart LR
 | **Address DIP (`SW1`)** | `IO9`(17), `IO3`(15), `IO8`(12), `IO18`(11) | `ADDR1`, `ADDR2`, `ADDR3`, `ADDR4` | Weights 1 / 2 / 4 / 8; external 10 kΩ pull-ups, ON closes to GND |
 | **USB / LED / Buttons** | `IO19`(13), `IO20`(14), `IO17`(10), `IO16`(9), `EN`(3), `IO0`(27) | `USB_DN/DP`, `LED_G/B`, `CHIP_PU`, `IO0` | Native Type-C USB, Green/Blue LEDs, RESET/BOOT buttons |
 | **Reserved MicroSD** | `IO10`(18), `IO11`(19), `IO12`(20) | `SD_DATA`, `SD_CLK`, `SD_CMD` | Via 0 Ω + 10 kΩ pull-ups to `CARD1` (1-bit SDMMC) |
-| **Unused 4G (`H2`)** | `IO1`(39), `IO2`(38), `IO43`(37), `IO44`(36) | `U2RXD`, `U2TXD`, `DTR`, `EN` | Routed to unpopulated `H2` (`IO2` via `R2` 499 Ω); keep open |
 | **Restricted / Strapping** | `IO35`(28), `IO36`(29), `IO37`(30), `IO45`(26), `IO46`(16) | `NC` (Floating) | `IO35–37`: internal OSPI PSRAM; `IO45`/`IO46`: boot/VDD_SPI strapping — do NOT pull |
 
 ---
@@ -152,4 +150,4 @@ This board integrates the industrial-grade EBYTE **E34-2G4H20D** 2.4 GHz wireles
   1. **Switch in Matching Pairs**: For CH0–CH3, paired switches `SW4+SW8`, `SW5+SW9`, `SW6+SW10`, and `SW7+SW11` must slide to the same side (note: Sheet 5 of the schematic PDF visually overlaps `SW4–SW7` symbols; follow physical PCB silkscreen — 2× 6-pin DPDT switches per channel).
   2. **Fixed Onboard 120 Ω RS485 Termination**: All four channels (`U5–U8`) populate fixed 120 Ω resistors (`R17/R22/R27/R32`) across `A`–`B`. Suitable for point-to-point or bus endpoints; depopulate if connecting mid-bus on a multi-drop RS485 daisy chain.
   3. **Power & RF Transmission**: USB-only power delivers ~4.5–4.7 V on `+5V` through `D8` and does NOT power `CN2`/`CN3`. Supply `CN1` (7–33 V DC) for full 20 dBm RF operation or external loads, and always attach a 50 Ω 2.4 GHz SMA antenna before power-up.
-  4. **Pin Isolation**: Keep 4G header `H2` unpopulated and unshorted; keep `IO35–IO37` (internal OSPI PSRAM) and `IO45`/`IO46` (strapping pins) floating.
+  4. **Pin Isolation**: Keep `IO35–IO37` (internal OSPI PSRAM) and `IO45`/`IO46` (strapping pins) floating without external pull-ups or pull-downs.

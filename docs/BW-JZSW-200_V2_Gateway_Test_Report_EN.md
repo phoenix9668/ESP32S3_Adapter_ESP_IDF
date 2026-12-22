@@ -12,7 +12,7 @@
 | Field | Recorded Value | Field | Recorded Value |
 |---|---|---|---|
 | **Product Name** | Data Communication Gateway (V2) | **Model Number** | `BW-JZSW-200` |
-| **Hardware Version** | `V2.0` (Anodized Aluminum Wall-Mount) | **RF Configuration** | 2.4 GHz FHSS Wireless (4G Not Equipped) |
+| **Hardware Version** | `V2.0` (Anodized Aluminum Wall-Mount) | **RF Configuration** | 2.4 GHz FHSS Wireless (Expansion Sealed) |
 | **Firmware Version** | `V2.0` (Embedded RTOS Firmware) | **Node Address** | `0x03` (`16` hardware IDs, `0x00–0x0F`) |
 | **Serial Number (S/N)** | `BW200-2606-0001` | **Lot / Batch No.** | `LOT-202606-V2-01` |
 | **Test Date** | `2026-06-25` | **Ambient Temp / RH** | `25.2 °C` / `48 %RH` |
@@ -20,7 +20,7 @@
 
 ### EUT Multi-Angle Visual Record
 
-| Front (`WEIGHT` / `POWER`) | Top Panel Silkscreen | Right Side (`RX`/`TX`/`SWITCH`) | Rear (`RF` SMA / `WIFI/4G` Plugged) |
+| Front (`WEIGHT` / `POWER`) | Top Panel Silkscreen | Right Side (`RX`/`TX`/`SWITCH`) | Rear (`RF` SMA / `Wi-Fi` Sealed) |
 | :---: | :---: | :---: | :---: |
 | ![EUT Front](./images/bw-jzsw-200-front.jpg) | ![EUT Top](./images/bw-jzsw-200-top.jpg) | ![EUT Side](./images/bw-jzsw-200-side.jpg) | ![EUT Rear](./images/bw-jzsw-200-rf.jpg) |
 
@@ -60,7 +60,7 @@
 |---|---|---|---|---|
 | `CQ-01` | Anodized Enclosure & Print | Scratch-free anodized aluminum finish; crisp, wear-resistant GOKE & port markings | Clean finish; crisp, durable silkscreen | **PASS** |
 | `CQ-02` | Aviation Ports & Mount Ears | Secure 4-bolt `WEIGHT` & `POWER` aviation flanges; aligned wall-mount slots | Tightly fastened; smooth connector mating | **PASS** |
-| `CQ-03` | RF Connector & Dust Plug | Rear `RF` (`SMA-K`) threads square & tight; unused `WIFI/4G` cutout firmly plugged | SMA torque verified; dust seal seated | **PASS** |
+| `CQ-03` | RF Connector & Dust Plug | Rear `RF` (`SMA-K`) threads square & tight; unused `Wi-Fi` cutout firmly plugged | SMA torque verified; dust seal seated | **PASS** |
 | `CQ-04` | Power Switch & Status LEDs | Crisp tactile detent on stainless `SWITCH`; uniform `RX` green & `TX` blue lenses | Crisp actuation; clean LED alignment | **PASS** |
 | `CQ-05` | Power & Port Surge Guards | Verify PTC over-current, reverse-polarity & serial ESD protection components intact | All protection stages verified present | **PASS** |
 | `CQ-06` | Internal Assembly & Harness | Core board, RF module & aviation wiring harnesses secured against vibration | Clean routing & anti-vibration fastening | **PASS** |

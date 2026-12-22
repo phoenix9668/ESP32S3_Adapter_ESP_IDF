@@ -2,7 +2,7 @@
 
 > **Manufacturer**: Beijing Goke Agriculture Machinery Co.,Ltd. (GOKE 国科农牧)  
 > **Model Number**: `BW-JZSW-200` (V2)  
-> **Wireless Configuration**: **2.4 GHz FHSS Wireless Transceiver**; 4G / Wi-Fi not equipped on this model (reserved port dust-sealed)  
+> **Wireless Configuration**: **2.4 GHz FHSS Wireless Transceiver**; reserved `Wi-Fi` expansion port factory dust-sealed  
 > **Firmware Version**: `V2.0` · **Document Revision**: `Rev 1.0`
 
 ---
@@ -17,7 +17,7 @@ The **BW-JZSW-200 (V2)** is a commercial-grade **2.4 GHz wireless serial data co
 | :---: | :---: |
 | ![BW-JZSW-200 Front View](./images/bw-jzsw-200-front.jpg) | ![BW-JZSW-200 Top View](./images/bw-jzsw-200-top.jpg) |
 
-| Right Side (`RX` / `TX` LEDs & `SWITCH`) | Rear Edge (`RF` SMA-K & Plugged `WIFI/4G`) |
+| Right Side (`RX` / `TX` LEDs & `SWITCH`) | Rear Edge (`RF` SMA-K & Sealed `Wi-Fi`) |
 | :---: | :---: |
 | ![BW-JZSW-200 Right Side](./images/bw-jzsw-200-side.jpg) | ![BW-JZSW-200 Rear RF Port](./images/bw-jzsw-200-rf.jpg) |
 
@@ -39,7 +39,7 @@ The **BW-JZSW-200 (V2)** is a commercial-grade **2.4 GHz wireless serial data co
 | Silkscreen Label | Position | Physical Connector / Element | Functional Description |
 |---|---|---|---|
 | **`RF`** | Rear (Left) | Gold `SMA-K` female bulkhead | 2.4 GHz `50 Ω` external RF antenna port (tighten antenna before power-on) |
-| **`WIFI/4G`** | Rear (Right) | Reserved cutout w/ rubber dust plug | 4G / Wi-Fi not equipped on this variant; factory dust-sealed |
+| **`2.4G/WIFI`** | Rear (Right) | Reserved cutout w/ rubber dust plug | Reserved Wi-Fi expansion antenna port (unused on this variant; factory dust-sealed) |
 | **`RX`** | Right (Top) | Panel green LED indicator | Pulses `120 ms` when weighing telemetry queues for RF TX; boot address blink |
 | **`TX`** | Right (Middle) | Panel blue LED indicator | Pulses `120 ms` when peripheral reply queues for RF TX; boot address blink |
 | **`SWITCH`** | Right (Bottom) | Stainless latching power pushbutton | Master gateway DC power ON / OFF control |
@@ -101,7 +101,7 @@ flowchart LR
 | **Operating Mode** | Full-duplex transparent transmission; automatic `10 min` RF link refresh for continuous stability |
 | **Reference Range** | **`~2.5 km`** (clear line-of-sight, `20 dBm`, `250 kbps`, `5 dBi` antenna, `2.5 m` elevation) |
 | **Antenna Interface** | External gold `SMA-K` bulkhead (female center pin), `50 Ω` impedance |
-| **4G / Cellular / Wi-Fi** | Not equipped on this variant (reserved cutout factory dust-sealed) |
+| **Wireless Expansion** | Reserved `Wi-Fi` antenna cutout (unused on standard variant; factory dust-sealed) |
 
 ### 3.3 Commercial Serial Interfaces
 
@@ -164,4 +164,4 @@ flowchart LR
 1. **Connect Antenna First**: Always tighten a matched `2.4 GHz 50 Ω` antenna onto the rear `RF` (`SMA-K`) port prior to power-on transmission to ensure optimal RF range and protect the RF power amplifier.
 2. **DC Power Wiring**: Supply clean `DC 12–24 V` commercial DC power through the front `POWER` aviation receptacle, ensure the locking collar is secured, and actuate the side `SWITCH` to power on.
 3. **RS485 Bus Termination**: Onboard `120 Ω` bus termination is enabled for point-to-point or end-of-line deployment; consult technical support for termination matching if installing mid-bus on a multi-drop RS485 network.
-4. **Dust-Seal Integrity**: Keep the factory rubber dust plug firmly seated in the unused rear `WIFI/4G` cutout to protect internal electronics from field dust and moisture.
+4. **Dust-Seal Integrity**: Keep the factory rubber dust plug firmly seated in the unused rear `Wi-Fi` cutout to protect internal electronics from field dust and moisture.
