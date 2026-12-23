@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="50mm" viewBox="0 0 800 500">
+  <defs>
+    <clipPath id="label-clip">
+      <rect x="0" y="0" width="800" height="500" rx="22" ry="22"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .f-mono { font-family: "Consolas", "SFMono-Regular", Menlo, monospace; }
+      .lbl-micro { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #64748B; letter-spacing: 0.9px; }
+      .val-main { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0F172A; }
+      .val-spec { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #0F172A; }
+    </style>
+  </defs>
+
+  <!-- Clipped Label Body -->
+  <g clip-path="url(#label-clip)">
+    <!-- Pure White Background -->
+    <rect x="0" y="0" width="800" height="500" fill="#FFFFFF"/>
+
+    <!-- Top Corporate Accent Stripe (GOKE Enclosure Green) -->
+    <rect x="0" y="0" width="800" height="16" fill="#55773E"/>
+
+    <!-- Header Row: Brand & Version Pill -->
+    <g transform="translate(36, 40)">
+      <!-- Minimal Geometric Accent Mark -->
+      <rect x="0" y="4" width="6" height="36" rx="1.5" fill="#55773E"/>
+      <text x="18" y="34" class="f-sans" font-size="31" font-weight="800" fill="#55773E" letter-spacing="2.2">GOKE</text>
+      <text x="128" y="33" class="f-sans" font-size="12.5" font-weight="600" fill="#64748B" letter-spacing="0.4">PRODUCT SPECIFICATION LABEL</text>
+    </g>
+
+    <!-- Right Header Version & Rating Pill -->
+    <rect x="614" y="45" width="150" height="32" rx="4" fill="#F4F7F1" stroke="#C5D4B8" stroke-width="1"/>
+    <text x="689" y="66" text-anchor="middle" class="f-mono" font-size="13" font-weight="700" fill="#55773E" letter-spacing="0.6">V2 · 2.4 GHz</text>
+
+    <!-- Header Divider -->
+    <line x1="36" y1="98" x2="764" y2="98" stroke="#55773E" stroke-width="2"/>
+
+    <!-- Primary Identity Band: Product Name + Model Number -->
+    <g transform="translate(36, 118)">
+      <!-- Left: Product Name -->
+      <text x="0" y="18" class="lbl-micro">PRODUCT NAME</text>
+      <text x="0" y="56" class="f-sans" font-size="25.5" font-weight="800" fill="#0F172A" letter-spacing="-0.2">Data Communication Gateway</text>
+      <text x="0" y="81" class="f-sans" font-size="13" font-weight="500" fill="#475569">Commercial-Grade Wireless Serial Data Gateway</text>
+
+      <!-- Right: Highlighted Model Box -->
+      <rect x="466" y="2" width="262" height="86" rx="6" fill="#F4F7F1" stroke="#C5D4B8" stroke-width="1.2"/>
+      <rect x="466" y="2" width="6" height="86" rx="2" fill="#55773E"/>
+      <text x="488" y="27" class="lbl-micro">MODEL NUMBER</text>
+      <text x="488" y="67" class="f-mono" font-size="28" font-weight="700" fill="#55773E" letter-spacing="0.4">BW-JZSW-200</text>
+    </g>
+
+    <!-- Mid Hairline Divider -->
+    <line x1="36" y1="226" x2="764" y2="226" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <!-- Structured Physical & Origin Spec Grid (3 Columns) -->
+    <g transform="translate(36, 244)">
+      <!-- Col 1: Dimensions -->
+      <text x="0" y="20" class="lbl-micro">DIMENSIONS (L × W × H)</text>
+      <text x="0" y="60" class="val-spec" font-size="22.5">160 × 110 × 42 mm</text>
+      <text x="0" y="86" class="f-sans" font-size="12" fill="#64748B">Anodized Aluminum Enclosure</text>
+
+      <!-- Vertical Divider 1 -->
+      <line x1="306" y1="8" x2="306" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+      <!-- Col 2: Weight -->
+      <text x="330" y="20" class="lbl-micro">NET WEIGHT</text>
+      <text x="330" y="60" class="val-spec" font-size="22.5">450 g</text>
+      <text x="330" y="86" class="f-sans" font-size="12" fill="#64748B">Approx. 0.45 kg</text>
+
+      <!-- Vertical Divider 2 -->
+      <line x1="484" y1="8" x2="484" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+      <!-- Col 3: Country of Origin -->
+      <text x="508" y="20" class="lbl-micro">COUNTRY OF ORIGIN</text>
+      <text x="508" y="60" class="val-spec" font-size="22.5">Made in China</text>
+      <text x="508" y="86" class="f-sans" font-size="12" fill="#64748B">Origin: P.R. China (CN)</text>
+    </g>
+
+    <!-- Bottom Band Divider -->
+    <line x1="36" y1="366" x2="764" y2="366" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <!-- Footer: Manufacturer & S/N Field -->
+    <rect x="0" y="367" width="800" height="133" fill="#F8FAFC"/>
+    <g transform="translate(36, 386)">
+      <!-- Left: Manufacturer & Input Rating -->
+      <text x="0" y="16" class="lbl-micro">MANUFACTURER</text>
+      <text x="0" y="42" class="f-sans" font-size="15.5" font-weight="700" fill="#0F172A">Beijing Goke Agriculture Machinery Co.,Ltd.</text>
+      <text x="0" y="68" class="f-mono" font-size="12.5" font-weight="600" fill="#475569">POWER INPUT: DC 12–24 V   |   RF: 2.4 GHz FHSS</text>
+      <text x="0" y="88" class="f-sans" font-size="11" fill="#64748B">Operating Temp: -40 °C ~ +85 °C · Non-condensing</text>
+
+      <!-- Right: Printable S/N Box -->
+      <rect x="498" y="6" width="230" height="80" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+      <text x="514" y="28" class="lbl-micro" font-size="10.5">SERIAL NO. (S/N)</text>
+      <line x1="514" y1="70" x2="712" y2="70" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,3"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Die-Cut Hairline Border -->
+  <rect x="1" y="1" width="798" height="498" rx="22" ry="22" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+</svg>
